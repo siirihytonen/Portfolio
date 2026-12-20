@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siiri Hytönen, design portfolio</title>
+    <meta name="description" content="Design engineer building creative synthesis between people and technology." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Siiri Hytönen, design portfolio" />
+    <meta property="og:description" content="Design engineer building creative synthesis between people and technology." />
+    <link rel="canonical" href="https://siirihytonen.fi/" />
+    <meta property="og:url" content="https://siirihytonen.fi/" />
+    <!-- Link previews need the full address -->
+    <meta property="og:image" content="https://siirihytonen.fi/images/thesis/prototypes-2x2.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- The home opening starts near-black before anything else paints; SkyHome takes over from here -->
+    <script>
+      (function () {
+        var h = location.hash;
+        var home = h === '' || h === '#' || h === '#/';
+        if (home && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          document.documentElement.dataset.theme = 'night';
+          document.documentElement.dataset.intro = 'dark';
+        }
+      })();
+    </script>
+    <style>
+      html[data-intro='dark'],
+      html[data-intro='dark'] body {
+        background: #0B0509;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-ckOA62zL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-RDDM9czB.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
